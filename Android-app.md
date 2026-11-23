@@ -1,0 +1,35 @@
+# Android app
+
+*Magyarul: [[Android-alkalmazás]]*
+
+| | | | |
+|---|---|---|---|
+| ![](https://github.com/hg0mv/ionoprop/raw/main/img/telefon1.jpg) | ![](https://github.com/hg0mv/ionoprop/raw/main/img/telefon2.jpg) | ![](https://github.com/hg0mv/ionoprop/raw/main/img/telefon3.jpg) | ![](https://github.com/hg0mv/ionoprop/raw/main/img/telefon4.jpg) |
+
+Needs Android 7 or newer. It uses the same calculation core as the desktop version.
+
+## Installing
+
+**Google Play (closed test):** sign up as a tester at https://play.google.com/apps/testing/hu.ionoprop.app, or write to qsl@hg0mv.hu (I need the e-mail address of your Google account).
+
+**From the APK:** download `ionoprop-….apk` from the [Releases](https://github.com/hg0mv/ionoprop/releases) page and open it on the phone.
+1. The first time, the phone asks for permission to “Install unknown apps”. Allow it for the browser you downloaded with.
+2. If Play Protect warns you, choose “Install anyway” (sometimes under “More details”).
+
+The app collects no data and has no ads.
+
+## Use
+
+- **On first start** it asks for your QTH locator; change it later by tapping “QTH: … ✎” in the header.
+- **Map:** MUF / foF2 colour map or band coverage (buttons under the map). Tap the map: new target at that point.
+- **Time slider:** 0–23 hours ahead; tap “Now” to go back.
+- **Targets:** tap a row to see its 24-hour forecast below. White dot = strong real spot, grey ring = weak (FT8) only, red dot = disturbance (aurora / flare).
+- **24-hour forecast:** tap a column to jump to that hour.
+- **Mode** (in the header, e.g. “SSB”): tap for SSB → CW → FT8.
+- **＋ Target:** your own target by locator, callsign or prefix. Long-press a row: long path, save, delete.
+- **⟳:** refresh data now. **Stat:** check against the collected real spots (7 days), with a “save suggestion” button.
+- **PSK Reporter** (switch at the bottom): only while the app is on screen. Little traffic even on mobile data.
+- **Notify on band openings** (switch at the bottom): every 30 minutes the app checks the data in the background too and sends a notification (Es, F2 on 8 / 6 m, your own targets, from 0.9.1 meteor showers). Android asks for notification permission when you turn it on.
+- **Widget:** long-press the home screen → Widgets → IonoProp. Shows solar activity and the band suggestion, updated every 30 minutes.
+- **Language:** the “🌐 English” / “🌐 Magyar” button at the bottom. On first start the phone's language decides.
+- *From 0.9.1:* **Meteor** line under the suggestion, **❓ What do the values mean?** button, **Distances in miles** switch (miles by default in the US and UK).
