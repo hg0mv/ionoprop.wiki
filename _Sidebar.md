@@ -30,7 +30,7 @@
 - [[Rig control]]
 - [[Shack display]]
 - [[Android app]]
-- [[Command-line program]]
+- [[Command - line program]]
 - [[Glossary]]
 - [[How it works?]]
 - [[FAQ]]
