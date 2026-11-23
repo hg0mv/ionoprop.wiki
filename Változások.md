@@ -1,0 +1,23 @@
+# Változások
+
+*English: [[Changelog]]*
+
+- **0.9.1** (2026. november 26.): meteorraj-naptár riasztással (a csúcs órára pontosan), magyarázatok az értékekhez (`?`), km / mérföld (`K`), kíméletesebb letöltés a KC2G-ről (kézi frissítésnél is legalább 5 perc, hiba után egyre hosszabb szünet).
+- **0.9:** teljes képernyős shack-kijelző mód (`F11`, `-F`, körbejáró térkép `-C`), Raspberry Pi támogatás (kis kijelzők, `make autostart`), menüpont és ikon telepítéskor.
+- **0.8:** riasztás sávnyitáskor (asztali felugró sáv, Androidon értesítés), angol nyelv, Android kezdőképernyő-widget, éles megjelenítés nagyított Windows-kijelzőn (Linuxon `IONOPROP_SCALE`).
+- **0.7:** saját célterületek (lokátor, hívójel, prefix), SSB / CW / FT8, szürkevonal és hosszú út, 11 m, Yaesu CAT.
+- **0.6:** sporadikus E, jobb modell magas MUF-ra, Kp-előrejelzés.
+- **0.5:** 8 m és 6 m, MUF-skála 50 MHz-ig, Windows-változat.
+
+## Tervek
+
+| Változat | Várható | Újdonság |
+|---|---|---|
+| 1.0 | 2026. dec. 10. | teljesítmény és antenna megadása, spotok szűrése jelerősség szerint |
+| 1.1 | 2026. dec. 24. | NCDXF jeladók (melyik szól éppen) |
+| 1.2 | 2027. jan. 7. | azimutális térkép a QTH-ra |
+| 1.3 | 2027. jan. 21. | több rádiótípus vezérlése (asztali változat) |
+| 1.4 | 2027. febr. 4. | sarki fény és Bz |
+| 1.5 | 2027. febr. 18. | DX Cluster és RBN |
+
+A tervek változhatnak.
