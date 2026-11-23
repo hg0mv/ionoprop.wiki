@@ -33,5 +33,5 @@
 - [[Command line program]]
 - [[Glossary]]
 - [[How it works?]]
-- [[FAQ]]
+- [[F.A.Q]]
 - [[Changelog]]
