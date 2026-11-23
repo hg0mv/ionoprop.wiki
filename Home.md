@@ -22,7 +22,7 @@
 | [[Parancssori program]] | [[Command-line program]] |
 | [[Fogalmak]] | [[Glossary]] |
 | [[Hogyan számol?]] | [[How it works?]] |
-| [[GYIK]] | [[FAQ]] |
+| [[GYIK]] | [[F.A.Q.]] |
 | [[Változások]] | [[Changelog]] |
 
 **Letöltés / Download:** https://github.com/hg0mv/ionoprop/releases
