@@ -1,0 +1,33 @@
+# Keyboard shortcuts
+
+*Magyarul: [[Billentyűk]]*
+
+| Key / mouse | What it does |
+|---|---|
+| ← → or mouse wheel | time −1 / +1 hour (24 hours ahead) |
+| ↑ ↓ | select target in the list |
+| `M` / `F` | MUF / foF2 map |
+| `1` … `9`, `0`, `-`, `=` | band map: 160, 80, 60, 40, 30, 20, 17, 15, 12, 10, 8, 6 m |
+| `C` | 11 m (CB) |
+| `U` | mode: SSB → CW → FT8 |
+| `T` or `+` | new target (locator, callsign, prefix) |
+| `S` | save the point selected on the map as a target |
+| `Delete` | delete the selected own target |
+| `H` | long path on/off for the selected target |
+| `X` | radio (Yaesu CAT) setup |
+| right-click on a band | the rig tunes to that band |
+| `L` | enter your own locator |
+| `P` | real spots (PSK Reporter) on/off |
+| `A` | band-opening alerts on/off |
+| `N` | language: Hungarian / English |
+| `K` | distance: km / miles *(from 0.9.1)* |
+| `?` | explanations of the values *(from 0.9.1)* |
+| `R` | refresh data now |
+| `F11` | full screen on/off |
+| `Esc` | in full screen: leave full screen; otherwise quit |
+| `Q` | quit |
+| click on the map | new target at that point |
+| click a table row | select target |
+| click the forecast | jump to that hour |
+
+Most of these can also be reached by clicking the header labels: QTH, mode, Alerts, Radio, HU / EN, ?.
