@@ -14,7 +14,7 @@
 - [[Android-alkalmazás]]
 - [[Parancssori program]]
 - [[Fogalmak]]
-- [[Hogyan számol]]
+- [[Hogyan számol?]]
 - [[GYIK]]
 - [[Változások]]
 
@@ -32,6 +32,6 @@
 - [[Android app]]
 - [[Command-line program]]
 - [[Glossary]]
-- [[How it works]]
+- [[How it works?]]
 - [[FAQ]]
 - [[Changelog]]
