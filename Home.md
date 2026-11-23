@@ -21,7 +21,7 @@
 | [[Android-alkalmazás]] | [[Android app]] |
 | [[Parancssori program]] | [[Command-line program]] |
 | [[Fogalmak]] | [[Glossary]] |
-| [[Hogyan számol]] | [[How it works]] |
+| [[Hogyan számol?]] | [[How it works?]] |
 | [[GYIK]] | [[FAQ]] |
 | [[Változások]] | [[Changelog]] |
 
