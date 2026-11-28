@@ -1,6 +1,6 @@
 # Parancssori program
 
-*English: [[Command-line program]]*
+*English: [[Command line program]]*
 
 Ugyanaz a számolás szöveges kiírással: Linuxon `ionoprop`, Windowson `ionoprop-cli.exe` (parancssorból, cmd-ből vagy PowerShellből indítsd). A grafikus programban beállított lokátort és saját célokat használja.
 

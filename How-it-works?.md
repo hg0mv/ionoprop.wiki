@@ -1,6 +1,6 @@
 # How it works
 
-*Magyarul: [[Hogyan számol]]*
+*Magyarul: [[Hogyan számol?]]*
 
 ## Data
 

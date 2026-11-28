@@ -26,7 +26,7 @@ So you can see directly whether the forecast matches reality.
 For every spot the program calculates what it would have predicted for that path, frequency and time, and logs it. From this it makes statistics:
 
 - **On Android:** the **Stat** button (7 days), with a “save suggestion” button.
-- **From the command line:** `ionoprop -V 7` (evaluate the last 7 days), `ionoprop -V 7 -W` (save the suggested parameters). See [[Command-line program]].
+- **From the command line:** `ionoprop -V 7` (evaluate the last 7 days), `ionoprop -V 7 -W` (save the suggested parameters). See [[Command line program]].
 
 The report shows the hit rate band by band and suggests a MUF factor and absorption limits. Both programs use the saved values (delete `params.conf` to go back to the defaults).
 

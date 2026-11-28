@@ -1,6 +1,6 @@
 # Gyakori kérdések
 
-*English: [[FAQ]]*
+*English: [[F.A.Q.]]*
 
 **Ingyenes?**
 Igen, reklám és regisztráció nélkül. Ha hasznos, a fejlesztést itt támogathatod: https://ko-fi.com/hg0mv

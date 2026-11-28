@@ -1,6 +1,6 @@
 # Hogyan számol
 
-*English: [[How it works]]*
+*English: [[How it works?]]*
 
 ## Adatok
 

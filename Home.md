@@ -19,7 +19,7 @@
 | [[Rádióvezérlés]] | [[Rig control]] |
 | [[Shack-kijelző]] | [[Shack display]] |
 | [[Android-alkalmazás]] | [[Android app]] |
-| [[Parancssori program]] | [[Command-line program]] |
+| [[Parancssori program]] | [[Command line program]] |
 | [[Fogalmak]] | [[Glossary]] |
 | [[Hogyan számol?]] | [[How it works?]] |
 | [[GYIK]] | [[F.A.Q.]] |
