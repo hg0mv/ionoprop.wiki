@@ -2,6 +2,7 @@
 
 *English: [[Changelog]]*
 
+- **1.0** (2026. december 10.): teljesítmény (5–1000 W) és antenna (rövid, vertikál, dipól, kis vagy nagy yagi) megadása, a javaslat ehhez igazodik (`W`, `O`, Androidon az **Állomás** sor, parancssorban `-p`, `-A`); valódi vételek szűrése jelerősség szerint (`D`); simított, többszínű sávtérkép színsávos jelmagyarázattal.
 - **0.9.1** (2026. november 26.): meteorraj-naptár riasztással (a csúcs órára pontosan), magyarázatok az értékekhez (`?`), km / mérföld (`K`), kíméletesebb letöltés a KC2G-ről (kézi frissítésnél is legalább 5 perc, hiba után egyre hosszabb szünet).
 - **0.9:** teljes képernyős shack-kijelző mód (`F11`, `-F`, körbejáró térkép `-C`), Raspberry Pi támogatás (kis kijelzők, `make autostart`), menüpont és ikon telepítéskor.
 - **0.8:** riasztás sávnyitáskor (asztali felugró sáv, Androidon értesítés), angol nyelv, Android kezdőképernyő-widget, éles megjelenítés nagyított Windows-kijelzőn (Linuxon `IONOPROP_SCALE`).
@@ -13,7 +14,7 @@
 
 | Változat | Várható | Újdonság |
 |---|---|---|
-| 1.0 | 2026. dec. 10. | teljesítmény és antenna megadása, spotok szűrése jelerősség szerint |
+| 1.0.1 | 2026. dec. 17. körül | NOAA 3 napos összefoglaló (terjedés és napaktivitás), viharriasztás, a térkép nagyítása |
 | 1.1 | 2026. dec. 24. | NCDXF jeladók (melyik szól éppen) |
 | 1.2 | 2027. jan. 7. | azimutális térkép a QTH-ra |
 | 1.3 | 2027. jan. 21. | több rádiótípus vezérlése (asztali változat) |

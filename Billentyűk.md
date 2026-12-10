@@ -22,6 +22,9 @@
 | `N` | nyelv: magyar / angol |
 | `K` | távolság: km / mérföld *(0.9.1-től)* |
 | `?` | magyarázatok az értékekhez *(0.9.1-től)* |
+| `W` / `Shift+W` | adóteljesítmény fel / le: 5 … 1000 W *(1.0-tól)* |
+| `O` / `Shift+O` | antenna: rövid, vertikál, dipól, kis yagi, nagy yagi *(1.0-tól)* |
+| `D` / `Shift+D` | valódi vételek szűrése jelerősség szerint: mind, ≥ −20 … 0 dB *(1.0-tól)* |
 | `R` | adatok frissítése most |
 | `F11` | teljes képernyő be/ki |
 | `Esc` | teljes képernyőn: kilépés a teljes képernyőből; különben a programból |

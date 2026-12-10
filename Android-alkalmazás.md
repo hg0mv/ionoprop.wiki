@@ -32,4 +32,5 @@ Az app nem gyűjt adatot, és reklám sincs benne.
 - **Értesítés sávnyitáskor** (lent kapcsolható): az app félóránként a háttérben is ránéz az adatokra, és értesítést küld (Es, F2 nyitás 8 / 6 m-en, saját célok, 0.9.1-től meteorraj). Bekapcsoláskor az Android engedélyt kér az értesítésekhez.
 - **Widget:** a kezdőképernyőn hosszan nyomva → Widgetek → IonoProp. Mutatja a napaktivitást és a sávjavaslatot, félóránként frissül.
 - **Nyelv:** lent a „🌐 English” / „🌐 Magyar” gomb. Első indításkor a telefon nyelve dönt.
+- *1.0-tól:* **Állomás** sor lent: teljesítmény (5–1000 W) és antenna (rövid, vertikál, dipól, kis vagy nagy yagi), a javaslat ehhez igazodik; a valódi vételek jelerősség szerint szűrhetők; simított, többszínű sávtérkép.
 - *0.9.1-től:* **Meteor** sor a javaslat alatt, **❓ Mit jelentenek az értékek?** gomb, **Távolság mérföldben** kapcsoló.

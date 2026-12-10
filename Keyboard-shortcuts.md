@@ -22,6 +22,9 @@
 | `N` | language: Hungarian / English |
 | `K` | distance: km / miles *(from 0.9.1)* |
 | `?` | explanations of the values *(from 0.9.1)* |
+| `W` / `Shift+W` | transmit power up / down: 5 … 1000 W *(from 1.0)* |
+| `O` / `Shift+O` | antenna: short, vertical, dipole, small yagi, large yagi *(from 1.0)* |
+| `D` / `Shift+D` | filter real spots by signal strength: all, ≥ −20 … 0 dB *(from 1.0)* |
 | `R` | refresh data now |
 | `F11` | full screen on/off |
 | `Esc` | in full screen: leave full screen; otherwise quit |

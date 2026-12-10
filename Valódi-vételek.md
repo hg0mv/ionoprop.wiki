@@ -21,6 +21,8 @@ A jelzéshez legalább 2 különböző állomáspár kell, a távoli végnek 800
 
 Így közvetlenül látod, egyezik-e az előrejelzés a valósággal.
 
+**Szűrés jelerősség szerint** *(1.0-tól)*: a `D` billentyűvel (vagy a fejlécben a PSK feliratra kattintva), Androidon lent a választóval beállíthatod, hogy csak az erősebb vételek számítsanak: mind, ≥ −20 dB … 0 dB. A szűrő mindenhol érvényes: térkép, táblázat, **Es most** sor, Es-riasztás. Alapból mind látszik.
+
 ## Ellenőrzés és hangolás
 
 A program minden vételnél kiszámolja, mit jósolt volna arra az útra, frekvenciára és időre, és naplózza. Ebből statisztika készül:

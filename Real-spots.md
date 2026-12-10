@@ -21,6 +21,8 @@ A mark needs at least 2 different station pairs, the far end within 800 km of th
 
 So you can see directly whether the forecast matches reality.
 
+**Filter by signal strength** *(from 1.0)*: with the `D` key (or by clicking the PSK label in the header), and on Android with the selector at the bottom, you can count only the stronger spots: all, ≥ −20 dB … 0 dB. The filter applies everywhere: map, table, **Es now** line, Es alerts. By default all spots are shown.
+
 ## Checking and tuning
 
 For every spot the program calculates what it would have predicted for that path, frequency and time, and logs it. From this it makes statistics:

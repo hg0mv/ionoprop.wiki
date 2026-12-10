@@ -32,4 +32,5 @@ The app collects no data and has no ads.
 - **Notify on band openings** (switch at the bottom): every 30 minutes the app checks the data in the background too and sends a notification (Es, F2 on 8 / 6 m, your own targets, from 0.9.1 meteor showers). Android asks for notification permission when you turn it on.
 - **Widget:** long-press the home screen → Widgets → IonoProp. Shows solar activity and the band suggestion, updated every 30 minutes.
 - **Language:** the “🌐 English” / “🌐 Magyar” button at the bottom. On first start the phone's language decides.
+- *From 1.0:* **Station** row at the bottom: power (5–1000 W) and antenna (short, vertical, dipole, small or large yagi), and the advice follows them; real spots can be filtered by signal strength; smoothed, multi-colour band map.
 - *From 0.9.1:* **Meteor** line under the suggestion, **❓ What do the values mean?** button, **Distances in miles** switch (miles by default in the US and UK).
