@@ -27,8 +27,9 @@ A Linux-változat forráscsomag, egy paranccsal lefordul.
 2. Telepítsd a fordításhoz szükséges csomagokat (egyszer kell):
    ```
    sudo apt install build-essential libcurl4-openssl-dev libx11-dev libfreetype-dev \
-                    libmosquitto-dev fonts-dejavu-core
+                    libmosquitto-dev fonts-dejavu-core libxrandr-dev
    ```
+   (a `libxrandr-dev` nem kötelező, nagy felbontású kijelzőn segít a nagyítás választásában)
 3. Lépj be a kicsomagolt mappába, és fordítsd le:
    ```
    make

@@ -32,6 +32,9 @@ KC2G asks users not to overload their server. Even on a manual refresh the progr
 **What screen size do I need?**
 On the desktop any normal monitor is plenty. On a Raspberry Pi 1024x600 works too; the program then scales itself down (see [[Shack display]]).
 
+**The text is too small (high-resolution laptop)?**
+From 1.0.1 on Linux the program follows the desktop scaling and gets bigger by itself on dense screens. If it is still not right: `Ctrl +` larger, `Ctrl -` smaller, `Ctrl 0` reset (also on Windows); the setting is remembered.
+
 **Where are the settings?**
 Linux: `~/.config/ionoprop/`; Windows: `%APPDATA%\IonoProp`. Downloaded data: `~/.cache/ionoprop/` or `%LOCALAPPDATA%\IonoProp\cache`.
 

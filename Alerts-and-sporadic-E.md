@@ -10,7 +10,8 @@ It alerts for:
 - **sporadic E** on 10 / 8 / 6 m (from real spots or the nearest ionosonde),
 - **F2 openings** on 8 / 6 m towards any target,
 - a band between 20 and 10 m becoming at least fair towards **your own (★) targets**,
-- *(from 0.9.1)* the day before and after the peak of a major **meteor shower** (see [[Meteor showers]]).
+- *(from 0.9.1)* the day before and after the peak of a major **meteor shower** (see [[Meteor showers]]),
+- *(from 1.0.1)* when NOAA gives at least a 30% chance of a **geomagnetic storm** today or tomorrow (upper bands may weaken).
 
 The same alert comes at most once every 3 hours, and not again after a restart.
 

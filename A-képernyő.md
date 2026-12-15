@@ -18,9 +18,11 @@ A térképen látszik még: az éjszakai árnyék, a Nap helye, a **szürkevonal
 
 Kattintás a térképen: új cél azon a ponton (útvonal + előrejelzés).
 
+*1.0.1-től:* a térkép fölött az egérgörgő a mutató helyére nagyít (legfeljebb ×8), a nagyított térkép egérrel húzható, dupla kattintásra visszaáll a teljes térkép.
+
 ## Jobb oldal
 
-- **Napaktivitás:** SFI (és 90 napos átlaga), Kp, röntgen (fler-osztály).
+- **Napaktivitás:** SFI (és 90 napos átlaga), Kp, röntgen (fler-osztály). *1.0.1-től* a **3 nap** sor a NOAA előrejelzéséből: várható napfluxus, viharesély, fleresély. Rákattintva (vagy `E`) jön a teljes összefoglaló: mit jelent ez a rádiózásra, és napi táblázat.
 - **Rétegek:** foF2, hmF2, MUF, foE a QTH fölött, és a közeli ionoszonda foEs-mérése. A `~` jel: a közelben nincs ionoszonda, az érték becslés.
 - **Javaslat:** a legjobb sáv közelre, Európába és DX-re, az **Es most** sor (sporadikus E nyitás), és 0.9.1-től a **Meteor** sor (lásd [[Meteorrajok]]).
 - **Célterületek:** sávonként, színekkel. Fehér pötty: erős valódi vétel arra; szürke karika: csak gyenge (FT8) vétel; piros pont: zavar (sarki fény, napkitörés). A ★ a saját célterület.

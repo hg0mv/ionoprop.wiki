@@ -10,7 +10,8 @@ Mikor szól:
 - **sporadikus E** 10 / 8 / 6 m-en (valódi vételek vagy a közeli ionoszonda szerint),
 - **F2 nyitás** 8 / 6 m-en bármelyik cél felé,
 - ha a **saját (★) célterületeid** felé 20 és 10 m között legalább közepes lesz egy sáv,
-- *(0.9.1-től)* egy nagy **meteorraj** csúcsa előtti és utáni napon (lásd [[Meteorrajok]]).
+- *(0.9.1-től)* egy nagy **meteorraj** csúcsa előtti és utáni napon (lásd [[Meteorrajok]]),
+- *(1.0.1-től)* ha a NOAA szerint ma vagy holnap legalább 30% az esélye egy **geomágneses viharnak** (a felső sávok gyengülhetnek).
 
 Ugyanarra legfeljebb 3 óránként szól, és újraindítás után sem jelez újra ugyanarra.
 

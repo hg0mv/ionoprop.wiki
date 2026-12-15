@@ -27,8 +27,9 @@ The Linux version is a source package that builds with one command.
 2. Install the build packages (once):
    ```
    sudo apt install build-essential libcurl4-openssl-dev libx11-dev libfreetype-dev \
-                    libmosquitto-dev fonts-dejavu-core
+                    libmosquitto-dev fonts-dejavu-core libxrandr-dev
    ```
+   (`libxrandr-dev` is optional; it helps choose the scaling on high-resolution screens)
 3. Go into the unpacked folder and build:
    ```
    make

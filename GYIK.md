@@ -32,6 +32,9 @@ A KC2G kéri, hogy ne terheljük a szerverét. A program kézi frissítésnél i
 **Mekkora kijelző kell?**
 Asztalon egy átlagos monitor bőven elég. Raspberry Pi-n 1024x600 is jó, ilyenkor a program magától kicsinyít (lásd [[Shack-kijelző]]).
 
+**Túl kicsik a betűk (nagy felbontású laptop)?**
+Az 1.0.1-től Linuxon a program követi az asztal nagyítását, és sűrű kijelzőn magától nagyobb. Ha így sem jó: `Ctrl +` nagyít, `Ctrl -` kicsinyít, `Ctrl 0` visszaáll (Windowson is), és a program megjegyzi.
+
 **Hol vannak a beállítások?**
 Linuxon `~/.config/ionoprop/`, Windowson `%APPDATA%\IonoProp`. A letöltött adatok: `~/.cache/ionoprop/`, illetve `%LOCALAPPDATA%\IonoProp\cache`.
 

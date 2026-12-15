@@ -20,7 +20,7 @@ Click on the map: new target at that point (path + forecast).
 
 ## Right side
 
-- **Solar activity:** SFI (and its 90-day mean), Kp, X-ray (flare class).
+- **Solar activity:** SFI (and its 90-day mean), Kp, X-ray (flare class). *From 1.0.1* the **3 days** line from the NOAA forecast: expected solar flux, storm chance, flare chance. Click it (or `E`) for the full summary: what it means for radio, with a daily table.
 - **Layers:** foF2, hmF2, MUF, foE above your QTH, and foEs from the nearest ionosonde. A `~` sign: no ionosonde nearby, the value is an estimate.
 - **Suggestion:** best band for local, Europe and DX, the **Es now** line (sporadic E opening), and from 0.9.1 the **Meteor** line (see [[Meteor showers]]).
 - **Targets:** band by band, in colour. White dot: strong real spot that way; grey ring: weak (FT8) spots only; red dot: disturbance (aurora, flare). ★ marks your own targets.

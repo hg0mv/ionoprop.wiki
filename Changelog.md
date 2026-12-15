@@ -2,6 +2,7 @@
 
 *Magyarul: [[Változások]]*
 
+- **1.0.1** (December 2026): propagation and solar activity – the NOAA 3-day forecast in plain words with a daily table (`E`, on Android tap the Solar activity section); alert for an expected geomagnetic storm (≥ 30% today or tomorrow); map zoom with the mouse wheel (up to ×8), drag, double-click to reset; automatic scaling on high-resolution screens on Linux, `Ctrl +` / `Ctrl -` / `Ctrl 0` (Linux, Windows); `Esc` first closes the open window.
 - **1.0** (10 December 2026): power (5–1000 W) and antenna (short, vertical, dipole, small or large yagi) settings, and the advice follows them (`W`, `O`, the **Station** row on Android, `-p`, `-A` on the command line); real spots filtered by signal strength (`D`); smoothed, multi-colour band map with a colour-bar legend.
 - **0.9.1** (26 November 2026): meteor shower calendar with alerts (peak to the hour), explanations of the values (`?`), km / miles (`K`), gentler downloading from KC2G (at least 5 minutes even on manual refresh, longer and longer pauses after errors).
 - **0.9:** full-screen shack display mode (`F11`, `-F`, rotating map `-C`), Raspberry Pi support (small screens, `make autostart`), menu entry and icon on install.
@@ -14,7 +15,6 @@
 
 | Version | Expected | New |
 |---|---|---|
-| 1.0.1 | around 17 Dec 2026 | NOAA 3-day summary (propagation and solar activity), storm alert, map zoom |
 | 1.1 | 24 Dec 2026 | NCDXF beacons (which one is on air now) |
 | 1.2 | 7 Jan 2027 | azimuthal map centred on your QTH |
 | 1.3 | 21 Jan 2027 | control of more radio types (desktop) |

@@ -4,7 +4,7 @@
 
 | Billentyű / egér | Mit csinál |
 |---|---|
-| ← → vagy egérgörgő | idő −1 / +1 óra (24 órát előre) |
+| ← → vagy egérgörgő (a térképen kívül) | idő −1 / +1 óra (24 órát előre) |
 | ↑ ↓ | cél kijelölése a listában |
 | `M` / `F` | MUF- / foF2-térkép |
 | `1` … `9`, `0`, `-`, `=` | sávtérkép: 160, 80, 60, 40, 30, 20, 17, 15, 12, 10, 8, 6 m |
@@ -25,11 +25,16 @@
 | `W` / `Shift+W` | adóteljesítmény fel / le: 5 … 1000 W *(1.0-tól)* |
 | `O` / `Shift+O` | antenna: rövid, vertikál, dipól, kis yagi, nagy yagi *(1.0-tól)* |
 | `D` / `Shift+D` | valódi vételek szűrése jelerősség szerint: mind, ≥ −20 … 0 dB *(1.0-tól)* |
+| `E`, vagy kattintás a „3 nap: …” sorra | terjedés és napaktivitás: NOAA 3 napos összefoglaló *(1.0.1-től)* |
+| `Ctrl +` / `Ctrl -` / `Ctrl 0` | felirat nagyítása / kicsinyítése / alapméret, a program megjegyzi *(1.0.1-től)* |
 | `R` | adatok frissítése most |
 | `F11` | teljes képernyő be/ki |
-| `Esc` | teljes képernyőn: kilépés a teljes képernyőből; különben a programból |
+| `Esc` | előbb a nyitott magyarázatot vagy összefoglalót zárja be *(1.0.1-től)*; teljes képernyőn: kilépés a teljes képernyőből; különben a programból |
 | `Q` | kilépés |
 | kattintás a térképen | új cél azon a ponton |
+| görgő a térkép fölött | nagyítás a mutató helyére (legfeljebb ×8) *(1.0.1-től)* |
+| húzás a térképen | a nagyított térkép mozgatása *(1.0.1-től)* |
+| dupla kattintás a térképen | vissza a teljes térképre *(1.0.1-től)* |
 | kattintás a táblázat sorára | cél kijelölése |
 | kattintás az előrejelzésen | ugrás arra az órára |
 
