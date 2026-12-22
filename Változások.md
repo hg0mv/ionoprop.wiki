@@ -2,6 +2,7 @@
 
 *English: [[Changelog]]*
 
+- **1.1** (2026. december 22.): NCDXF jeladók – egy ablakban látszik, melyik jeladó szól most 20, 17, 15, 12 és 10 méteren, merre és milyen messze van, és mekkora eséllyel hallod (`B`, Androidon a **Jeladók (NCDXF)** gomb); sorra kattintva látszik az útvonal a térképen, asztali gépen jobb kattintásra a rádió a jeladó frekvenciájára áll CW-ben; a nem sugárzó adók jelölése az ncdxf.org listájából.
 - **1.0.1** (2026. december): terjedés és napaktivitás – a NOAA 3 napos előrejelzése egyszerű szavakkal, napi táblázattal (`E`, Androidon a Napaktivitás részre koppintva); riasztás várható geomágneses viharra (ma vagy holnap ≥ 30%); a térkép nagyítása egérgörgővel (×8-ig), húzás, dupla kattintásra vissza; nagy felbontású kijelzőn Linuxon automatikus nagyítás, `Ctrl +` / `Ctrl -` / `Ctrl 0` (Linux, Windows); az `Esc` előbb a nyitott ablakot zárja be.
 - **1.0** (2026. december 10.): teljesítmény (5–1000 W) és antenna (rövid, vertikál, dipól, kis vagy nagy yagi) megadása, a javaslat ehhez igazodik (`W`, `O`, Androidon az **Állomás** sor, parancssorban `-p`, `-A`); valódi vételek szűrése jelerősség szerint (`D`); simított, többszínű sávtérkép színsávos jelmagyarázattal.
 - **0.9.1** (2026. november 26.): meteorraj-naptár riasztással (a csúcs órára pontosan), magyarázatok az értékekhez (`?`), km / mérföld (`K`), kíméletesebb letöltés a KC2G-ről (kézi frissítésnél is legalább 5 perc, hiba után egyre hosszabb szünet).
@@ -15,7 +16,6 @@
 
 | Változat | Várható | Újdonság |
 |---|---|---|
-| 1.1 | 2026. dec. 24. | NCDXF jeladók (melyik szól éppen) |
 | 1.2 | 2027. jan. 7. | azimutális térkép a QTH-ra |
 | 1.3 | 2027. jan. 21. | több rádiótípus vezérlése (asztali változat) |
 | 1.4 | 2027. febr. 4. | sarki fény és Bz |
