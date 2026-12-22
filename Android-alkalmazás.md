@@ -35,3 +35,12 @@ Az app nem gyűjt adatot, és reklám sincs benne.
 - *1.0.1-től:* a Napaktivitás részben a **3 nap** sor (NOAA előrejelzés); rákoppintva a teljes összefoglaló. Viharriasztás értesítésként, ha ma vagy holnap legalább 30% a vihar esélye.
 - *1.0-tól:* **Állomás** sor lent: teljesítmény (5–1000 W) és antenna (rövid, vertikál, dipól, kis vagy nagy yagi), a javaslat ehhez igazodik; a valódi vételek jelerősség szerint szűrhetők; simított, többszínű sávtérkép.
 - *0.9.1-től:* **Meteor** sor a javaslat alatt, **❓ Mit jelentenek az értékek?** gomb, **Távolság mérföldben** kapcsoló.
+
+## NCDXF jeladók *(1.1-től)*
+
+A **Jeladók (NCDXF) »** gomb (a Napaktivitás rész alatt) megmutatja, melyik jeladó szól most 14,100, 18,110, 21,150, 24,930 és 28,200 MHz-en. A 18 jeladó 10 másodpercenként váltja egymást, a teljes kör 3 perc.
+
+- Minden sorban: hívójel és hely, az esély, irány és távolság, hány másodpercig szól még, és ki jön utána.
+- Esély: `+`, `++`, `+++` vagy **zárva** (CW-re, a jeladó 100 W-jára és a saját antennádra számolva). **nem ad:** a jeladó most nem sugároz. **?:** nincs adat az állapotáról.
+- Sorra koppintva az ablak bezárul, és a térképen látszik az útvonal (görgess fel hozzá, ha nem látod).
+- A menetrend internet nélkül is működik, a telefon órája alapján, ezért az legyen pontos. Az állapotlista az ncdxf.org-ról jön, naponta egyszer.

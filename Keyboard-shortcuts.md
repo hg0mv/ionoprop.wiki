@@ -27,6 +27,8 @@
 | `D` / `Shift+D` | filter real spots by signal strength: all, ≥ −20 … 0 dB *(from 1.0)* |
 | `R` | refresh data now |
 | `E`, or click the “3 days: …” line | propagation and solar activity: NOAA 3-day summary *(from 1.0.1)* |
+| `B`, or click “Beacons »” | NCDXF beacons: which one is on air now on 20, 17, 15, 12 and 10 m *(from 1.1)* |
+| click / right-click a beacon row | path on the map / the rig tunes to the beacon frequency in CW *(from 1.1)* |
 | `Ctrl +` / `Ctrl -` / `Ctrl 0` | text larger / smaller / default size, remembered *(from 1.0.1)* |
 | `F11` | full screen on/off |
 | `Esc` | first closes an open explanation or summary *(from 1.0.1)*; in full screen: leave full screen; otherwise quit |

@@ -35,3 +35,12 @@ The app collects no data and has no ads.
 - *From 1.0.1:* the **3 days** line in the Solar activity section (NOAA forecast); tap it for the full summary. Storm alert as a notification when the chance of a storm is at least 30% today or tomorrow.
 - *From 1.0:* **Station** row at the bottom: power (5–1000 W) and antenna (short, vertical, dipole, small or large yagi), and the advice follows them; real spots can be filtered by signal strength; smoothed, multi-colour band map.
 - *From 0.9.1:* **Meteor** line under the suggestion, **❓ What do the values mean?** button, **Distances in miles** switch (miles by default in the US and UK).
+
+## NCDXF beacons *(from 1.1)*
+
+The **Beacons (NCDXF) »** button (below the Solar activity section) shows which beacon is on air now on 14.100, 18.110, 21.150, 24.930 and 28.200 MHz. The 18 beacons take turns every 10 seconds; a full cycle takes 3 minutes.
+
+- Each row shows the callsign and place, the chance, bearing and distance, the seconds left and which one comes next.
+- Chance: `+`, `++`, `+++` or **closed** (for CW, the beacon’s 100 W and your antenna). **off air:** the beacon is not transmitting at present. **?:** no data about its status.
+- Tap a row: the window closes and the map shows the path (scroll up if you don’t see it).
+- The schedule also works offline, using the phone’s clock, so keep that accurate. The status list comes from ncdxf.org, once a day.

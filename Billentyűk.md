@@ -26,6 +26,8 @@
 | `O` / `Shift+O` | antenna: rövid, vertikál, dipól, kis yagi, nagy yagi *(1.0-tól)* |
 | `D` / `Shift+D` | valódi vételek szűrése jelerősség szerint: mind, ≥ −20 … 0 dB *(1.0-tól)* |
 | `E`, vagy kattintás a „3 nap: …” sorra | terjedés és napaktivitás: NOAA 3 napos összefoglaló *(1.0.1-től)* |
+| `B`, vagy kattintás a „Jeladók »” feliratra | NCDXF jeladók: melyik szól most 20, 17, 15, 12 és 10 m-en *(1.1-től)* |
+| kattintás / jobb kattintás egy jeladó sorára | útvonal a térképen / a rádió a jeladó frekvenciájára áll CW-ben *(1.1-től)* |
 | `Ctrl +` / `Ctrl -` / `Ctrl 0` | felirat nagyítása / kicsinyítése / alapméret, a program megjegyzi *(1.0.1-től)* |
 | `R` | adatok frissítése most |
 | `F11` | teljes képernyő be/ki |
