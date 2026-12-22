@@ -15,7 +15,7 @@ No. Your locator stays on your computer. The PSK Reporter subscription only asks
 The program is new and has no paid code-signing certificate. Click “More info”, then “Run anyway”.
 
 **Play Protect warns me on Android.**
-Choose “Install anyway”. The app is also in a closed test on Google Play, you can install it from there (see [[Android app]]).
+Choose “Install anyway”. If an app installed before 22 December 2026 will not update, uninstall it first (see [[Android app]]).
 
 **What does the `~` sign mean?**
 There is no ionosonde nearby, the value is only an estimate.

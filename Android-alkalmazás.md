@@ -10,7 +10,7 @@ Android 7 vagy újabb kell hozzá. Ugyanazzal a számoló maggal készül, mint 
 
 ## Telepítés
 
-**Google Play (zártkörű teszt):** jelentkezz tesztelőnek a https://play.google.com/apps/testing/hu.ionoprop.app oldalon, vagy írj a qsl@hg0mv.hu címre (a Google-fiókod e-mail-címe kell hozzá).
+> ⚠️ **Ha 2026. december 22. előtt telepítetted az appot,** előbb töröld a régit, és csak utána telepítsd az újat: azóta más (saját) kulcs írja alá, ezért a telefon nem engedi ráfrissíteni. A törléssel a beállítások és a saját célterületek is elvesznek, írd fel őket előtte.
 
 **APK-ból:** töltsd le az `ionoprop-….apk` fájlt a [Releases](https://github.com/hg0mv/ionoprop/releases) oldalról, és nyisd meg a telefonon.
 1. Első alkalommal a telefon engedélyt kér: „Ismeretlen alkalmazások telepítése”. Engedélyezd annak a böngészőnek, amivel letöltötted.

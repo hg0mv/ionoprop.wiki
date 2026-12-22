@@ -10,7 +10,7 @@ Needs Android 7 or newer. It uses the same calculation core as the desktop versi
 
 ## Installing
 
-**Google Play (closed test):** sign up as a tester at https://play.google.com/apps/testing/hu.ionoprop.app, or write to qsl@hg0mv.hu (I need the e-mail address of your Google account).
+> ⚠️ **If you installed the app before 22 December 2026,** uninstall the old one first, then install the new one: it is now signed with a different (own) key, so the phone will not update over it. Uninstalling also removes your settings and own targets, so note them down first.
 
 **From the APK:** download `ionoprop-….apk` from the [Releases](https://github.com/hg0mv/ionoprop/releases) page and open it on the phone.
 1. The first time, the phone asks for permission to “Install unknown apps”. Allow it for the browser you downloaded with.

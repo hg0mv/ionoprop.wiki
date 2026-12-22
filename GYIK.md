@@ -15,7 +15,7 @@ Nem. A lokátor a gépeden marad. A PSK Reporter-feliratkozás csak a környéke
 A program új, és nincs megvásárolt aláíró tanúsítványa. Kattints a „További információ”, majd a „Futtatás mindenképp” gombra.
 
 **Androidon a Play Protect figyelmeztet.**
-Válaszd a „Telepítés mindenképp” lehetőséget. Az app a Google Play zártkörű tesztjében van, ott is telepíthető (lásd [[Android-alkalmazás]]).
+Válaszd a „Telepítés mindenképp” lehetőséget. Ha a 2026. december 22. előtt telepített app nem frissül, előbb töröld a régit (lásd [[Android-alkalmazás]]).
 
 **Mit jelent a `~` jel?**
 A közelben nincs ionoszonda, az érték csak becslés.
